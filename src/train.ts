@@ -1,3 +1,5 @@
+// MITASK L
+
 function reverseSentence(sentensce: string): string {
   const words: string[] = sentensce.split(" ");
 
