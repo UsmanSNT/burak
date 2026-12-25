@@ -1,15 +1,26 @@
+// MITASK N
+
+function palindromCheck(text: string): boolean {
+  const reversed = text.split("").reverse().join("");
+  return text === reversed;
+}
+
+console.log(palindromCheck("dad")); // true
+console.log(palindromCheck("arra")); // true
+console.log(palindromCheck("Hello")); // false
+
 // MITASK L
 
-interface SquareNumber {
-  number: number;
-  square: number;
-}
+// interface SquareNumber {
+//   number: number;
+//   square: number;
+// }
 
-function getSquareNumbers(arr: number[]): SquareNumber[] {
-  return arr.map((num) => ({ number: num, square: num * num }));
-}
+// function getSquareNumbers(arr: number[]): SquareNumber[] {
+//   return arr.map((num) => ({ number: num, square: num * num }));
+// }
 
-console.log(getSquareNumbers([1, 2, 3]));
+// console.log(getSquareNumbers([1, 2, 3]));
 // [
 //   { number: 1, square: 1 },
 //   { number: 2, square: 4 },
