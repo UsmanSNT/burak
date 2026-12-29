@@ -1,15 +1,14 @@
-// MITASK N
+// MITASK O
 
-function palindromCheck(text: string): boolean {
-  const reversed = text.split("").reverse().join("");
-  return text === reversed;
+function calculateSumOfNumbers(arr: any[]): number {
+  return arr.reduce((sum: number, item: any) => {
+    return typeof item === "number" && !Number.isNaN(item) ? sum + item : sum;
+  }, 0);
 }
 
-console.log(palindromCheck("dad")); // true
-console.log(palindromCheck("arra")); // true
-console.log(palindromCheck("Hello")); // false
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])); // 45
 
-// MITASK L
+//MITASK N
 
 // interface SquareNumber {
 //   number: number;
