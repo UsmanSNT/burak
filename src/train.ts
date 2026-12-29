@@ -40,3 +40,11 @@ console.log(palindromCheck("Hello")); // false
 // }
 
 // console.log(reverseSentence("We like coding!"));
+
+// Project Standards:
+// - Logging standards
+// - Naming standards:
+//   Function, method, variable: camelCase
+//   Class: PascalCase
+//   Folder: kebab-case
+//   CSS: snake_case
