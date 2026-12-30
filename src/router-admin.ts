@@ -1,18 +1,20 @@
 import express from "express";
 const routerAdmin = express.Router();
-import resturnatController from "./controllers/resturnat.controller ";
-// Restaurant
-routerAdmin.get("/", resturnatController.goHome);
+import restaurantController from "./controllers/restaurant.controller";
+
+/** Restaurant */
+routerAdmin.get("/", restaurantController.goHome);
 
 routerAdmin
-  .get("/login", resturnatController.getLogin)
-  .post("/login", resturnatController.processLogin);
+  .get("/login", restaurantController.getLogin)
+  .post("/login", restaurantController.processLogin);
 
 routerAdmin
-  .get("/signup", resturnatController.getSignup)
-  .post("/signup", resturnatController.processSignup);
-// Product
-// User
+  .get("/signup", restaurantController.getSignup)
+  .post("/signup", restaurantController.processSignup);
+
+/** Product */
+/** User */
 
 export default routerAdmin;
 
