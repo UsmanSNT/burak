@@ -1,12 +1,26 @@
-// MITASK O
+// MITASK P
 
-function calculateSumOfNumbers(arr: any[]): number {
-  return arr.reduce((sum: number, item: any) => {
-    return typeof item === "number" && !Number.isNaN(item) ? sum + item : sum;
-  }, 0);
+function objectToArray(obj: Record<string, any>): [string, any][] {
+  const result: [string, any][] = [];
+
+  for (const key in obj) {
+    result.push([key, obj[key]]);
+  }
+
+  return result;
 }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])); // 45
+console.log(objectToArray({ a: 10, b: 20 }));
+
+// MITASK O
+
+// function calculateSumOfNumbers(arr: any[]): number {
+//   return arr.reduce((sum: number, item: any) => {
+//     return typeof item === "number" && !Number.isNaN(item) ? sum + item : sum;
+//   }, 0);
+// }
+
+// console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])); // 45
 
 //MITASK N
 
