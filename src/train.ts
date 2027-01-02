@@ -61,3 +61,8 @@ console.log(objectToArray({ a: 10, b: 20 }));
 //   Class: PascalCase
 //   Folder: kebab-case
 //   CSS: snake_case
+
+/**
+  Traditional FD => BSSR => EJS
+  Modern FED  =>SPA
+ */
