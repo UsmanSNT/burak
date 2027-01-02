@@ -9,7 +9,8 @@ mongoose
     console.log("MongoDB connect succeed");
     const PORT = process.env.PORT ?? 3003;
     app.listen(PORT, function () {
-      console.log(`The server is running successfully on port: ${PORT}`);
+      console.info(`The server is running successfully on port: ${PORT}`);
+      console.info(`Admen project in http://localhost:${PORT}/admin \n`);
     });
   })
   .catch((err) => console.log("Error on connection MongoDB", err));
