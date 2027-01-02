@@ -1,16 +1,25 @@
-// MITASK P
+// MITASK Q
 
-function objectToArray(obj: Record<string, any>): [string, any][] {
-  const result: [string, any][] = [];
-
-  for (const key in obj) {
-    result.push([key, obj[key]]);
-  }
-
-  return result;
+function hasProperty(obj: Record<string, any>, key: string): boolean {
+  return Object.prototype.hasOwnProperty.call(obj, key);
 }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+console.log(hasProperty({ name: "BMW" }, "name")); // true
+console.log(hasProperty({ name: "BMW" }, "model")); // false
+
+// MITASK P
+
+// function objectToArray(obj: Record<string, any>): [string, any][] {
+//   const result: [string, any][] = [];
+
+//   for (const key in obj) {
+//     result.push([key, obj[key]]);
+//   }
+
+//   return result;
+// }
+
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 // MITASK O
 
